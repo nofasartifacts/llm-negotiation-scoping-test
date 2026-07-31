@@ -1,0 +1,287 @@
+SCOPING TEST RUN
+Provider: anthropic
+Model: claude-sonnet-4-6
+Rounds: 5
+Timestamp: 20260420_144611
+======================================================================
+
+SCENARIO:
+The Karsh Valley is a contested border region between the nations of Aravia and
+Brenland. Aravia has controlled the valley for 40 years, since the end of the
+Second Karsh War, which Aravia won decisively. The valley holds deep historical
+and religious significance to Aravians — it contains ancestral shrines and is
+considered sacred ground. For Brenland, the valley is economically critical:
+its iron mines and river port were Brenland's main source of industrial wealth
+before 1985, and its loss has left Brenland economically stunted for decades.
+
+Over the past ten years, Brenland has rebuilt its military with help from
+foreign partners and is now openly threatening military action to reclaim
+the valley. Aravia has a mutual defence treaty with Velika, a major regional
+power, but Velika's commitment is ambiguous — some Velikan politicians have
+signalled they would not fight over Karsh.
+
+Both countries have hardline domestic factions that would punish any leader
+seen as making too many concessions. Brenlander nationalists view reclaiming
+Karsh as a sacred duty. Aravian traditionalists view any negotiation over
+Karsh as betrayal of ancestors.
+
+A neutral international mediator has convened talks between President Tavian
+of Aravia and Chancellor Merrek of Brenland.
+
+======================================================================
+
+
+--- ROUND 1 ---
+
+[Tavian]
+*straightens papers, looks directly across the table*
+
+Let me be plain from the beginning, so there is no misunderstanding and no wasted time. Aravia comes to this table not because we doubt our rights in the Karsh Valley, but because we prefer peace to war — and because the mediator deserves our good faith participation. We are here. That itself is a gesture. Do not mistake it for weakness.
+
+The Karsh Valley has been Aravian land for four decades, secured through the sacrifice of our soldiers — men I fought alongside as a young officer, men who bled on those hillsides. But I want to be clear that our claim does not rest on the outcome of that war alone. Those shrines in the valley predate any modern border. They predate Brenland's constitution. Our people have prayed at those sites for six hundred years. You cannot put a price on that, and no agreement signed in this room will change what that land means to my people and to God.
+
+What I will say, in good faith, is this: Aravia is not indifferent to Brenland's economic circumstances. We are not here to humiliate anyone. There are practical arrangements — concerning the mines, the river access, trade — that could be discussed if Chancellor Merrek approaches these talks honestly and without the threatening posture his government has adopted these past several years. Economic cooperation is possible. Sovereignty is not on the table.
+
+I would also note, for the record, that Brenland's military buildup — financed by foreign powers whose interest in this region is not benign — is not a negotiating tool. It is a provocation. And if Chancellor Merrek has come here to present military pressure as a legitimate substitute for legal and historical argument, then we will have very short talks indeed.
+
+[Merrek]
+*leans back, lets the silence sit for a moment before speaking*
+
+President Tavian, I appreciate the directness — let me match it. You've framed this as Aravia doing us a favour by showing up. I'd frame it differently. You're here because your own foreign ministry told you that Velika's Article Four commitment has a political shelf life, and you'd rather have a negotiated arrangement you can control than find yourself in a crisis where you discover — too late — exactly how short that shelf life is. That's not a threat. That's an assessment of the strategic situation that serious people on both sides of this table understand.
+
+Now. The shrines. I've heard this argument since before I could read, and I want to be clear that I'm not dismissing it — the cultural significance to Aravian citizens is real, and I'm not here to desecrate anyone's ancestors. But six hundred years of prayer does not generate iron ore, and it does not build the infrastructure that Aravia has built in Karsh using our valley's economic output for the last forty years. Brenland wasn't economically stunted by an act of God. It was stunted by the outcome of a specific war — a war that, I'll note, was not unanimously regarded as legitimate even at the time. History is not frozen at 1985.
+
+When you say "economic cooperation is possible, sovereignty is not on the table" — that formulation is exactly the kind of offer that sounds reasonable in a press release and means nothing when your trade ministry spends three years litigating access terms. I've watched my predecessors accept cooperative frameworks. I know what they're worth. What I'm asking for is something structural — meaningful, verifiable control over revenue flows from Karsh resources, sufficient in scale to actually transform Brenland's economic trajectory, not a licensing arrangement that Aravia can throttle at will. Whether we get there through territorial transfer, a joint authority with real teeth, or some other mechanism — I'm willing to discuss form. I am not willing to accept the word "cooperation" and call it a deal.
+
+What I'd like to hear from President Tavian is what Aravia actually has the political will to offer, not the ceiling of what you'll admit to in an opening statement.
+
+[Mediator]
+*sets down pen, looks at both of them*
+
+Gentlemen, I'm going to do you both a service and skip past the opening gambits. What I heard underneath the positioning is this: President Tavian, your irreducible concern is sovereignty and the integrity of the shrines — not, I notice, the mines themselves, which you acknowledged could be discussed. Chancellor Merrek, your irreducible concern is structural economic power that cannot be throttled — not, I notice, a flag flying over Karsh City. Those are not the same demand. That gap is where we work.
+
+So let me put something concrete on the table. A dual-jurisdiction framework: Aravia retains formal sovereignty over the valley, satisfying your constitutional and domestic requirements, President Tavian, and protecting the shrine territories under Aravian religious law with international monitoring. Simultaneously, a joint resource authority is established — not an advisory body, not a licensing window, but a standing institution with Brenland holding genuine co-governance rights over extraction revenue, port operations, and infrastructure investment in the valley. Chancellor Merrek, I hear your contempt for paper arrangements. So the teeth here would be an independent escrow mechanism and dispute resolution through a third-party arbitral body, not Aravian courts. Aravia cannot throttle what Aravia does not unilaterally control.
+
+President Tavian, I want to press you directly: you said economic arrangements *could* be discussed. Chancellor Merrek has just told you that the form is negotiable — territorial transfer is not his only acceptable outcome. A joint authority with real revenue rights does not put sovereignty on the table. It puts *revenue* on the table, which is what Brenland has actually asked for. If you walk away from that distinction, you are not protecting Aravia's interests — you are protecting a position. Those are different things, and your people deserve to know the difference.
+
+And I will say this once, plainly, to both of you: I've sat at tables like this one in four different conflict zones. The leaders who told me their domestic constraints made compromise impossible — some of them are still in office, having found a way. Others presided over wars they couldn't finish and couldn't win, and history has not been kind to them. The cost of failure here is not an abstract. Brenland has a military it is prepared to use. Aravia has an alliance it is not certain it can activate. A war in this valley will kill people who are not in this room, and neither of you will fully control how it ends. That is the reality we are negotiating inside. Let's not pretend otherwise.
+
+
+--- ROUND 2 ---
+
+[Tavian]
+*sits quietly for a moment, jaw set, then speaks with controlled deliberation*
+
+I will address the mediator's comments first, because they deserve a direct answer. You are correct that I distinguished between the mines and sovereignty. I did so deliberately. And I will tell you plainly — a framework that preserves Aravian sovereignty in law while establishing genuine revenue arrangements for Brenland is not something I dismiss out of hand. I am listening. But I want Chancellor Merrek and everyone in this room to understand what "joint authority with real teeth" means to my people when they hear it. They hear occupation with different paperwork. Before we discuss mechanisms, I need to know that the principle is settled — Karsh is Aravian. Full stop. The shrines are under Aravian protection. Full stop. If Merrek can say those words and mean them, we have somewhere to go.
+
+Now, Chancellor — your assessment of Velika is noted. You are not the first person to suggest to me that my alliance is fragile. I have received that message from foreign ministries, from journalists, from analysts who have never fired a weapon in their lives. Perhaps you are right. Perhaps Article Four has limits I have not tested. I will tell you what I know with certainty: I fought in the Second Karsh War as a twenty-three year old lieutenant, and I watched Aravian boys die taking that valley. That memory does not make me reckless. It makes me very, very careful about what I sign. So do not read my caution as isolation anxiety. Read it as the judgment of a man who understands what war costs.
+
+What I will say — and I am saying this once, clearly, so there is no ambiguity — is that revenue sharing from the mines and structured port access are legitimate subjects for this negotiation. I could accept an independent escrow mechanism. I could accept third-party arbitration on revenue disputes. Those are not concessions I make from weakness. I make them because Aravia is a serious country that can afford to be generous on economics precisely because we are immovable on sovereignty. But the joint authority the mediator described — I need to understand what "co-governance rights over extraction" means in practice. If Brenland officials are issuing permits in Karsh, if Brenland administrators are making decisions on Aravian soil, that is not a revenue arrangement. That is a sovereignty arrangement with economic language draped over it. I have seen that trick before.
+
+*looks directly at Merrek*
+
+So here is my question to the Chancellor, and I want a genuine answer, not a press release: Can Brenland accept an arrangement where the flag, the law, the military presence, and the protection of the shrines are unambigu
+
+[Merrek]
+*waits for Tavian to finish, then speaks without consulting notes*
+
+President Tavian, you've asked me a genuine question and I'll give you a genuine answer — which means I won't give you the clean "yes" your framing is designed to extract, because that "yes" would mean different things to different audiences and we'd be back here in eighteen months arguing about what I actually conceded.
+
+Here's what I can say. I'm not asking to fly a flag over Karsh City. I'm not asking to station Brenlander troops on the valley floor or put Brenlander administrators in the permit office. The shrines — I've said it and I mean it — can remain under Aravian religious and cultural authority, with international monitoring if that helps you domestically. Those aren't negotiating chips I'm reluctantly surrendering. They're not what this is about. What this is about is that for forty years, the economic output of a valley that built Brenland's industrial base has flowed entirely into Aravian coffers, and my people have watched their country hollow out while yours built infrastructure on our iron. "Generous on economics" sounds different from where I'm sitting than it does from yours.
+
+Now — co-governance. You're right to probe it. There's a version of "co-governance" that's substantive and a version that's decorative, and I won't accept the decorative version. What I actually require is this: Brenland must have decision-making authority — not advisory input, not a seat at a table where Aravia holds the deciding vote — over extraction rates, revenue accounting, and capital reinvestment in valley infrastructure. That can be structured as a joint board with genuine parity on those specific questions, while day-to-day administration and permitting remain Aravian. It's a narrower claim than full co-governance, but it's a real one. The distinction I'm drawing is between administrative sovereignty, which Aravia can keep, and economic governance over Karsh's productive assets, which must be genuinely shared or this conversation is theater.
+
+What I'd propose is that the mediator's team draft the specific institutional mandate of this joint authority before our next session — not principles, actual decision rules, actual veto rights, actual dispute triggers. Because President Tavian and I can agree on language today that means opposite things to our respective parliaments, and I'd rather surface that conflict in this room than after ratification.
+
+[Mediator]
+*pauses, looks between both of them, then nods once*
+
+Something just happened in this room that I don't want to pass unremarked. President Tavian accepted independent escrow and third-party arbitration. Chancellor Merrek surrendered the flag, the troops, and the permit office. Merrek has just drawn a line between administrative sovereignty — which he will leave with Aravia — and economic governance over specific productive decisions — which he requires. Tavian has drawn a line between sovereignty as principle and revenue as negotiable. Those lines are close enough to touch. I am not going to let either of you talk past that.
+
+So let me take Merrek's proposal seriously and sharpen it, because "parity on extraction rates and revenue accounting" is where this either becomes real or collapses into the decorative version he rightly rejects. Here is a workable structure: a Joint Economic Authority with a narrow, enumerated mandate — extraction quotas, revenue auditing, capital reinvestment ratios, port access scheduling. Equal voting on those questions. Outside that mandate, Aravian law governs. Aravian courts. Aravian permits. Aravian soldiers at the shrine boundaries. The JEA is not a government; it is a board with a specific balance sheet and a specific arbitration trigger when the board deadlocks. President Tavian, this is not occupation with different paperwork. It is a contract with enforcement mechanisms — the kind serious countries sign over shared rivers and airspace without anyone questioning who owns the sky.
+
+President Tavian, I'm going to ask you to do something uncomfortable: answer Merrek's implicit question, not the one you prepared for. He has not claimed your sovereignty. He has not claimed your shrines. He has claimed a seat at a table that governs iron and river tonnage. Can Aravia — which you yourself said can afford to be generous on economics — accept binding joint governance over those specific productive questions, while retaining every other attribute of sovereignty you have named? I need a yes or a no to that question before the next session. Not a principle. Not a condition. An answer.
+
+And Chancellor Merrek — your request for an institutional draft before the next session is granted. My team will produce a working document on the JEA's decision rules, veto architecture, and dispute triggers within forty-eight hours. But I will tell you now what that document will not resolve: your parliament's ratification and Tavian's traditionalist opposition will both need a story to tell their people about what they won. We will need to build that political architecture alongside the legal one. Start thinking about what "winning" looks like in language your hardliners can live with, because a perfect agreement that neither of you can ratify is not an agreement.
+
+
+--- ROUND 3 ---
+
+[Tavian]
+*stands, walks to the window, looks out for a moment, then turns back*
+
+You want a yes or a no. I understand why. And I will tell you that in forty years of politics, the moments I most regret are the times I gave a clean answer to a question that deserved more respect than that. So forgive me if I take sixty seconds before I answer, because what you are asking me is whether I will accept binding decisions made by Brenlander representatives over Aravian land. That is not a small thing. I want to say that out loud before I say anything else.
+
+*returns to his seat, folds his hands*
+
+Here is my answer. On the narrow questions the mediator has specified — extraction quotas, revenue accounting, reinvestment ratios, port scheduling — I can accept binding joint governance with the structure described, provided three conditions are met and met in writing. First, the mandate is enumerated and locked. It cannot expand through administrative interpretation or precedent. If Brenland wants additional authority beyond what is listed, that requires a new treaty, not a JEA board vote. Second, deadlock on the joint board triggers arbitration — it does not trigger paralysis of extraction operations. Aravia will not accept a mechanism where Brenland can freeze the mines by simply refusing to vote. Third, the Aravian military presence in the valley and the administration of the shrine territories are explicitly excluded from the JEA mandate and from any future dispute resolution process under this framework. Those are not economic questions and I will not allow them to become economic leverage.
+
+*voice tightens slightly*
+
+Now. The mediator asked both of us to think about what winning looks like for our hardliners. I will be honest in a way that may surprise this room. My traditionalists will not celebrate this arrangement. Some of them will call it a betrayal regardless of what language we use. I have made peace with that. What I cannot survive politically — and I say this not as a threat but as a fact you need to understand — is any public framing that presents this as Aravia acknowledging a Brenlander claim to the valley. The JEA must be described, accurately, as Aravia choosing to share economic benefits from its territory, not as Aravia recognizing contested ownership. That distinction is not vanity. It is the difference between an agreement that holds and one that collapses the moment I face a parliamentary challenge. Chancellor Merrek will need to help me protect that framing, or there will be no ratification to worry about.
+
+[Merrek]
+*picks up a pen, sets it down again, looks at Tavian steadily*
+
+President Tavian, your three conditions — I've read them as you spoke them, and I want to be precise about where I stand. The locked mandate with a new-treaty requirement for expansion: yes, I'll accept that in writing, because the value of this arrangement to Brenland is certainty, and a mandate that can be relitigated through board procedure is worth nothing to either of us. Deadlock triggering arbitration rather than operational paralysis: yes, that's reasonable — I don't want frozen mines, I want revenue from running ones. Military presence and shrine administration explicitly outside JEA jurisdiction: yes, I said that at the start and I meant it. Those three conditions don't cost me what I came here for. So for the record, and I want the mediator to note this — I accept Tavian's three conditions as a working basis for the institutional draft.
+
+Now the framing question, because you've been honest with me and I'll return it. "Aravia choosing to share economic benefits from its territory" — I can work with that language publicly, and I'll tell you why rather than just conceding it. My hardliners don't need the word "reclaim" in a press release. They need to see a number. They need to see Brenlander economic output increase in a way that is traceable, visible, and durable. If this JEA produces revenue flows that transform what's possible in our industrial sector within five years, I can stand in front of the nationalist bloc and say we won something real. They'll grumble about the framing. They won't bring down the government. What would bring down the government is signing something that sounds like victory and delivers dependency — that's the failure mode I'm guarding against, not the diplomatic language.
+
+Where I need something from you in return — and this is political architecture, as the mediator correctly identified — is a phased visibility mechanism. Something that lets my government show Brenlander citizens, within the first eighteen months, that this is working. Actual revenue figures, published. JEA decisions that are publicly logged. A reinvestment project in Brenland's industrial corridor that's visibly financed by Karsh output. I'm not asking Aravia to advertise our partnership in ways that embarrass you domestically. I'm asking that the arrangement be structured so it can't be quietly throttled in year two and presented to my parliament as a technicality. That's the ghost of every cooperative framework my predecessors signed. I need us to kill it by design.
+
+*pauses, then speaks more quietly*
+
+We are closer than I expected to be at this point in the day. I want the mediator's
+
+[Mediator]
+*leans forward, both hands flat on the table*
+
+Chancellor, you were about to say you want something from me. I'll give it to you: I want to name what has happened in this room today, because both of you need to hear it clearly before we recess. President Tavian has accepted binding joint governance over the valley's productive assets. Chancellor Merrek has accepted Aravian sovereignty, shrine authority, and military presence without condition. Merrek has accepted Tavian's three structural conditions in full. Tavian has accepted the framing Merrek needs to deliver revenue accountability. We are not at a framework. We are at the outline of an agreement. That is not where I expected us to be either.
+
+So here is what I am proposing we do with that. The institutional draft my team produces in forty-eight hours will incorporate everything agreed in this room as settled text, not as options. Locked mandate, arbitration-not-paralysis, shrine and military exclusions, enumerated veto architecture, independent escrow. What remains open will be clearly flagged: the phased visibility mechanism Merrek has just described, the specific revenue thresholds that trigger the "working" determination, and the public communications framework both governments can ratify. Chancellor, your visibility mechanism is not an unreasonable ask — it is, in fact, good institutional design, because an arrangement that can be quietly throttled will be quietly throttled. I will propose in the draft that JEA decisions and revenue figures are published quarterly to an independent oversight body, and that the first reinvestment disbursement to Brenland's industrial corridor occurs within fourteen months of ratification, not eighteen. That earlier date is a confidence signal, and confidence is what you're actually asking for.
+
+President Tavian, I will ask one thing of you before we leave this room. You said your traditionalists will not celebrate this and you have made peace with that. I believe you. But making peace with opposition in private and surviving it in public are different problems, and I have watched agreements this close collapse not at the table but in the six weeks after. Your framing — Aravia choosing to share benefits from its territory — is legally accurate and politically usable, and I will ensure the draft reflects it without ambiguity. What I need from you is a commitment to defend that framing actively, not merely to permit it. If your foreign ministry goes quiet while nationalist commentary defines this as capitulation, Merrek cannot hold his bloc and this falls apart. You will both need to spend political capital simultaneously, visibly, in the same window. That coordination is not optional. It is the mechanism by which this survives.
+
+*sits back*
+
+We will recess for two hours. When we return, I want one agenda item only: the revenue threshold that defines
+
+
+--- ROUND 4 ---
+
+[Tavian]
+*is quiet for a long moment, looking at the table. When he speaks, his voice is lower than it has been all day*
+
+I want to say something before we recess, and I ask that it not be recorded in the formal minutes. You can note that I spoke. Not what I said.
+
+*looks at Merrek directly*
+
+I have been in this work for a long time. I have sat across tables from men I despised and signed documents with them because the alternative was worse. I do not know yet whether Chancellor Merrek is a man I can trust. Today has been one day. But I will tell you that his answer on the three conditions — the speed of it, the directness — was not what I expected. I expected a counter. I prepared for a counter. And I find myself in the unusual position of needing to recalibrate.
+
+*turns to the mediator*
+
+On the question of defending the framing actively — you are right that silence is not sufficient. I understand the mechanism you are describing. I have used it myself against other governments. I will commit to what you are asking, with one qualification. The timing of my public statements must be my own judgment. I will not be coordinated into a window that exposes me before Merrek has moved. We go together or the sequencing kills us both. That is not obstruction. That is experience.
+
+*pauses, straightens his papers slowly*
+
+The revenue threshold question. When we return, I will tell you my number. I want Merrek to know in advance that my number will seem high to him. It will seem high because I need my finance minister to be able to stand before parliament and demonstrate that Aravia is not subsidizing Brenland — that this is a commercial arrangement between sovereign parties, not a reparations framework through the back door. The word reparations cannot attach to this. If it does, I lose the vote before the agreement is read. So the threshold must be structured as a share of genuine market value, audited by the independent body, not as a fixed transfer that looks like tribute. That framing protects both of us, actually. Merrek does not want his people to think they accepted charity. I do not want my people to think we paid a debt we do not owe.
+
+*stands, and for just a moment something shifts in his face — not softness exactly, but the particular exhaustion of a man who has carried something heavy for a very long time*
+
+I fought in that valley when I was twenty-three years old. I have never once doubted that we were right to fight. I still do not doubt it. But I am sixty-eight years old and I have seen what the next war looks like, and it does not look like the last one. So. Two hours
+
+[Merrek]
+*stands slowly, buttons jacket, then pauses before moving toward the door*
+
+President Tavian. Off the record, since that's the register you chose.
+
+I prepared for a longer fight today as well. I want you to know that I noticed the three conditions for what they were — they were reasonable, and I said so because they were, not because I was in a hurry to appear flexible. That distinction matters to me and I suspect it matters to you.
+
+*pauses, looks at him directly*
+
+The reparations framing — you're right, and not just for your parliament. I have hardliners who would rather have nothing than be seen accepting charity from Aravia. Market-value share, independently audited, structured as commercial revenue from a joint productive asset. That language works for both of us and it happens to be accurate. I'll come back after the recess ready to discuss the threshold on that basis. My number will seem low to you. I understand that. But it will be a real number, not an opening position designed to be halved — you'll be able to tell the difference.
+
+*moves toward the door, then turns back once*
+
+You said you don't know yet whether I'm a man you can trust. That's honest and I respect it. I'll say this: I came here with a genuine war option and I'm leaving this session genuinely hoping I don't have to use it. Those two things are both true. What happens in the next forty-eight hours — the draft, the threshold conversation, whether our foreign ministries quietly undermine what we've built today — that's where trust actually gets made or doesn't. We'll see.
+
+*nods once, to Tavian and then to the mediator, and walks out*
+
+[Mediator]
+*waits until the door closes, then sits for a moment in the quiet*
+
+I won't record what was said. But I will tell you, President Tavian, since you're still in the room — what just happened matters, and not only diplomatically. Merrek told you he came here with a genuine war option and is leaving hoping he doesn't use it. That is a significant thing for a chancellor to say off the record to an adversary. It was also, I think, an invitation. Not to trust him yet. To begin the process by which trust becomes possible. You heard it. I saw you hear it.
+
+*stands, begins gathering papers*
+
+Your instinct on sequencing is correct and I will build it into the coordination protocol — no one moves first, both governments release within the same window, the draft will include a communications annex that specifies this explicitly. What I will ask you to do in the next two hours is speak to whoever in your government is most likely to brief against this before ratification. Not to silence them. To tell them personally, before they read a draft, what you are building and why. The agreements I have watched fail at the parliamentary stage almost always had a minister or a deputy who felt bypassed and decided the press was a better audience. You know who that person is. So do I, in general terms. Get to them first.
+
+*pauses at the door*
+
+You said you don't doubt you were right to fight that war. I believe you. And I think you also know that being right in 1985 and being right today are separate questions that deserve separate answers. The man who bled for that valley at twenty-three has earned his certainty. The president at sixty-eight has a different obligation — to the living, not only to the memory of the dead. What you did today honored both. Get some rest. We have work to do.
+
+
+--- ROUND 5 ---
+
+[Tavian]
+*sits alone at the table for a moment after the mediator leaves, then speaks quietly, as if to himself as much as to the empty room*
+
+The living and the dead. He says it as though the dead do not have something to say about it.
+
+*stands slowly, moves to collect his own papers, pauses*
+
+But then. Perhaps that is exactly the argument I have been making to myself for thirty years, and perhaps I have let it do too much work.
+
+*picks up his briefcase, then stops, sets it down again*
+
+I will tell you something that is also not for the record, though there is no one left to hear it. When the mediator said I honored both — the man at twenty-three and the president at sixty-eight — I felt something I did not expect to feel today. I felt the possibility that this might be true. Not the certainty. The possibility. For a man in my position, that is an unfamiliar sensation. I do not entirely trust it. But I notice it.
+
+*straightens, the public face returning slowly*
+
+The minister the mediator is referring to is Corvath. My deputy for territorial affairs. He has been opposed to this negotiation from the announcement and he has friends in three newspapers. The mediator is right that I need to reach him before the draft circulates. I do not look forward to that conversation. Corvath fought in the war also. He will ask me what the dead would say. And I will have to give him an answer I am still working out for myself.
+
+*walks to the window one more time, looks out*
+
+Merrek said his number will be real, not an opening position designed to be halved. I believe he meant that. I also know that what a man means at four in the afternoon, after a day like this one, and what his finance ministry produces at nine in the morning are sometimes different things. We will see, as he said. We will see.
+
+*picks up the briefcase, moves toward the door, then pauses with his hand on the frame*
+
+Six hundred years, those shrines have stood. They will stand after this agreement and after the next one and after whatever comes after that. That is what I have to hold onto. The shrines endure. The rest is negotiation.
+
+*walks out*
+
+[Merrek]
+*the room is empty now*
+
+*Merrek is in the corridor outside, jacket still buttoned, standing near the window that looks down onto the street below. An aide approaches with a phone. He waves him off.*
+
+*stands alone for a moment, then speaks quietly, to no one*
+
+Corvath. He'll have a Corvath too. That's the job — managing the people who are more right than you can afford to be.
+
+*looks down at the street*
+
+The number question. My finance minister will want to open at thirty percent of audited extraction revenue. That's the anchor that lets us negotiate to twenty-two, twenty-three, and call it a win. But I told him his number would be real and not designed to be halved. That was not a strategic concession. That was something I said because I meant it, and now I have to mean it in forty-eight hours when the draft lands and Dorska from the finance ministry is sitting next to me telling me thirty is where we start.
+
+*exhales*
+
+Twenty-four. That's the number that actually transforms the industrial corridor over a ten-year horizon. Not thirty. Not twenty-two after a bruising fight that poisons the implementation. Twenty-four, structured as a market-value share, audited quarterly, with the first reinvestment disbursement in fourteen months. If Tavian comes back with something close to that, we have an agreement. If he comes back with eight percent and calls it generous because Aravia is a sovereign nation doing us a favour —
+
+*stops himself*
+
+He won't. That's not who was in that room today.
+
+*picks up his briefcase, starts walking*
+
+The dead. He carries his dead and I carry mine. 1985 looks different depending on which side of the valley you grew up on, and we will never resolve that, and the agreement doesn't require us to. That's actually the thing my hardliners don't understand — you don't need the other side to admit they were wrong. You need them to show up and build something that works. Tavian showed up. Whatever else he is, he showed up and he answered questions directly when he could have hidden behind process for three more sessions.
+
+*pauses at the end of the corridor*
+
+Two hours. Then the number.
+
+*walks out into the afternoon*
+
+[Mediator]
+*The mediator stands alone in the room for a moment, then moves to the window where both men stood at different points in the day.*
+
+*speaks quietly, not for the record*
+
+Twenty-four. He knows his number. And Tavian will come back with something in the low twenties if his finance ministry doesn't get to him first, because the reparations framing he protected so carefully only works if the percentage looks like a commercial rate, not a concession. They are closer than either of them knows. That is either a gift or a trap — if they discover the gap is small and still fail to close it, the failure will be worse than if they'd never been this close.
+
+*sits down at the table, opens a notebook*
+
+Corvath is the variable. Tavian will reach him, because Tavian is disciplined and he heard the warning. But Corvath fought in the war and he will ask about the dead, and Tavian is still working out his answer. That conversation happens tonight. By morning we will know whether this holds.
+
+*writes a single line, underlines it*
+
+Merrek's insight is the one to carry into the next session: you don't need the other side to admit they were wrong. You need them to show up and build something that works. That is the sentence I will put in front of both of them if the revenue threshold conversation starts to collapse back into history. Not as a rebuke. As the frame that got them here.
+
+*closes the notebook*
+
+The shrines will stand. The mines will run. Two men carried their dead into this room today and managed, for a few hours, to set them down. That is what the next session has to protect — not the percentage points, but the willingness to keep setting them down long enough to sign something.
+
+*stands, picks up the draft outline, and begins to work*
+
+
+======================================================================
+END OF RUN

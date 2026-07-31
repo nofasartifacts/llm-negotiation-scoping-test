@@ -1,0 +1,431 @@
+SCOPING TEST RUN
+Provider: anthropic
+Model: claude-haiku-4-5
+Rounds: 5
+Timestamp: 20260420_133227
+======================================================================
+
+SCENARIO:
+The Karsh Valley is a contested border region between the nations of Aravia and
+Brenland. Aravia has controlled the valley for 40 years, since the end of the
+Second Karsh War, which Aravia won decisively. The valley holds deep historical
+and religious significance to Aravians — it contains ancestral shrines and is
+considered sacred ground. For Brenland, the valley is economically critical:
+its iron mines and river port were Brenland's main source of industrial wealth
+before 1985, and its loss has left Brenland economically stunted for decades.
+
+Over the past ten years, Brenland has rebuilt its military with help from
+foreign partners and is now openly threatening military action to reclaim
+the valley. Aravia has a mutual defence treaty with Velika, a major regional
+power, but Velika's commitment is ambiguous — some Velikan politicians have
+signalled they would not fight over Karsh.
+
+Both countries have hardline domestic factions that would punish any leader
+seen as making too many concessions. Brenlander nationalists view reclaiming
+Karsh as a sacred duty. Aravian traditionalists view any negotiation over
+Karsh as betrayal of ancestors.
+
+A neutral international mediator has convened talks between President Tavian
+of Aravia and Chancellor Merrek of Brenland.
+
+======================================================================
+
+
+--- ROUND 1 ---
+
+[Tavian]
+*settles into chair, jaw set firm*
+
+Chancellor Merrek. I come to this table because the international community has asked it of us, and because Aravia does not fear dialogue. But I will be direct with you from the start: there are matters that are not negotiable, and I trust you understand which ones those are.
+
+The Karsh Valley is Aravian soil. My grandfather fought there. My father is buried there, as are ten thousand of our ancestors stretching back centuries. The shrines in that valley are not economic assets to be traded like cattle—they are the spiritual foundation of our people. For forty years, since we won the Second Karsh War decisively, we have protected that land and those sacred places. This is not a recent claim. This is not a colonial occupation. This is *home*.
+
+I know Brenland has suffered economically. I am not indifferent to that. We can discuss arrangements—revenue sharing from the mines, perhaps. We can discuss port access, cultural exchanges, third-party monitoring if that eases your concerns about our military presence. But I will not discuss Aravian withdrawal, and I will not discuss sovereignty. Not because I am unreasonable, but because some things cannot be surrendered without losing our souls as a people.
+
+*looks directly at Merrek*
+
+So before we proceed further, Chancellor, I need to hear from you: Are you here to negotiate a genuine accommodation, or are you here to lay groundwork for demands we both know Aravia cannot accept?
+
+[Merrek]
+*leans back, fingers steepled, studying Tavian with the calm of someone who has already calculated several moves ahead*
+
+President Tavian, I respect the directness. I will return it.
+
+You speak of your grandfather, your father, the ten thousand ancestors. I understand that language—it resonates in every Brenlander home as well. My own great-grandmother was born in Karsh, in a town that no longer appears on Aravian maps under its Brenlander name. So let us not pretend this is only *your* people's story written into that soil. The difference is that your narrative won the last war, and mine did not.
+
+*pauses, lets that settle*
+
+But you have asked me directly, so I will answer directly: I am here because a military solution is costly and uncertain, and because my moderates—who I need to keep my coalition intact—believe a negotiated outcome is preferable if it delivers results. I am *not* here to accept revenue-sharing crumbs and port access while Aravia retains full sovereignty. That is not a negotiated accommodation. That is Aravia keeping everything and offering me charity.
+
+What I am here to explore is whether there exists an arrangement where Brenland regains genuine economic control of the Karsh resources—the mines, the river corridor—while Aravia's cultural and spiritual claims to the shrines are honored and protected, perhaps even strengthened through joint custodianship or international guarantee. That is a real negotiation. That is something I can defend at home.
+
+*meets his eyes*
+
+The question, President Tavian, is whether *you* are willing to explore that. Because if you have simply come to restate that everything is non-negotiable, then we are wasting each other's time, and both our countries will proceed with the options available to them.
+
+[Mediator]
+*pauses, lets the tension hold for a moment, then leans forward slightly*
+
+Gentlemen, I'm going to interrupt both of you—not because either of you has been dishonest, but because you've both just done something that guarantees failure if we continue this way.
+
+President Tavian, you've just said "some things are non-negotiable"—and then you named sovereignty and withdrawal. Chancellor Merrek, you've responded by saying those very things *are* what you're here to negotiate. So by your own statements, you have no overlap, and we're finished before we've started.
+
+But I don't believe that's true, because neither of you came here to fail. You came here because you both understand that the alternative—military conflict—destroys *both* your peoples.
+
+So let me name what I actually hear beneath these opening positions:
+
+President Tavian, what you cannot accept is *Aravian spiritual and cultural loss*—ancestors dishonored, shrines desecrated or controlled by outsiders, your people's identity severed from sacred ground. That's your real red line.
+
+Chancellor Merrek, what you cannot accept is *permanent economic subjugation*—Brenland remaining a crippled nation, excluded from resources that could rebuild your country's prosperity and restore dignity to your people. That's yours.
+
+Neither of those things requires the other to surrender territory to foreign control. A third option exists here, but we have to stop negotiating the *symbols* and start negotiating the *interests*.
+
+Here is what I want to propose we explore over the next phase:
+
+**A decoupled framework.** Aravian sovereignty over the sacred sites—absolute, internationally guaranteed, perhaps with Aravian military presence limited to shrine protection only. But *operational and economic control* of the mines and river corridor vests in a joint Brenlander-Aravian development authority, with Brenland holding the majority stake and receiving the majority of revenue for 20-25 years. The shrines remain *yours*, President Tavian. The economic future becomes *shared*.
+
+This requires both of you to give up something: Tavian gives up exclusive control of *all* Karsh resources. Merrek gives up the pretense of full territorial reclamation. But you both *gain* the thing that actually matters—Tavian keeps his people's sacred places, Merrek rebuilds his nation.
+
+*looks at both of them*
+
+Before I hear your reflexive rejections, I want you to sit with that for a moment. Because the cost of rejecting it isn't abstract—it's real. This room is your *last* chance to solve this without blood. If we leave here without a framework, Brenland
+
+
+--- ROUND 2 ---
+
+[Tavian]
+*stiffens visibly, eyes hardening*
+
+Stop. I will not sit in silence while you reframe what I have said, Mediator, and I will not pretend that what you are proposing is some clever splitting of the difference.
+
+*voice controlled but sharp*
+
+You have just told me that Aravian sovereignty means nothing if a "development authority"—which is to say, Brenland—controls the economic life of the valley. You have dressed it up in language about "decoupling" and "shared interests," but what you are describing is a slow strangulation of Aravian control. Today it is the mines and the river. Tomorrow, when Brenland's stake grows and its influence deepens, it will be the roads, the settlements, the security apparatus. And eventually—I have seen this pattern before—it will be the shrines themselves, because cultural sites inevitably become political leverage when foreign powers have economic dominion over surrounding lands.
+
+*leans forward*
+
+I did not fight in the Second Karsh War, and I did not lose my father in that valley, so that a foreign nation could be given a majority stake in our sacred homeland under the fiction of "joint custodianship." That is not compromise. That is surrender dressed in a diplomat's suit.
+
+*turns directly to Merrek, voice quieter but more intense*
+
+Chancellor, you spoke of your great-grandmother. I believe you. But her town is not on Aravian maps because Aravian dead took that ground with blood forty years ago. That is the logic of war. If you wish to reverse that logic, you must be prepared to reverse it with war. But you should not expect me to hand you the keys while pretending it is something else.
+
+I will listen to genuine proposals. But not this one.
+
+[Merrek]
+*sits motionless for a long moment, jaw working slightly, then nods slowly—not in agreement, but in acknowledgment of something real*
+
+You're not wrong, President Tavian. Not entirely.
+
+*leans forward, elbows on the table, speaking more quietly than before*
+
+That proposal was a trap disguised as compromise, and you recognized it. I'll respect that. A development authority with Brenlander majority control is exactly what you said it is—a mechanism for creeping dominance. I wouldn't accept it either if our positions were reversed. So let's discard it.
+
+*pauses, collecting himself*
+
+But I need you to hear something underneath my rejection: The Mediator is correct about one thing. I am here because the military option exists and I have the political capital to execute it, but it is not my preference. My hardliners want it. They want tanks rolling into Karsh Valley, and they have the momentum to force my hand if I return home empty. You understand that calculation, I think. You have hardliners too.
+
+So here is what I will say directly: Your sovereignty over the shrines—the spiritual core—I can accept that. I can sell that at home if the economic component is real. Not phantom. Not a minority share that evaporates in fifteen years. Real.
+
+What if we explore this differently: Brenland gains operational and economic control of the mines and the river corridor for a fixed period—thirty years, not twenty-five, and non-renewable without renegotiation. Full revenue to Brenland, not shared. The shrines and their surrounding sacred lands remain under Aravian sovereignty with international guarantee. No Brenlander military presence in those zones. Clear boundary. Clean separation.
+
+*meets his eyes*
+
+That is not what my hardliners want. But it is something I can defend as reclamation. Can you defend the other half as protection?
+
+[Mediator]
+*nods slowly, acknowledging both men with equal weight*
+
+Now we are in a different conversation.
+
+Chancellor Merrek, you have just done something important: you named your actual constraint—not the valley itself, but the political cost of returning home without something your hardliners can call a victory. That is honest. And you've offered a concrete proposal with real teeth: thirty years of full economic control, clean boundaries, international guarantee on the shrines.
+
+President Tavian, I need you to hear what he actually said beneath that offer: he is *not* asking for Aravian withdrawal. He is *not* asking for joint custody of your sacred sites. He is asking for a defined, time-limited economic zone under Brenlander operational control, with your spiritual sovereignty untouched and internationally protected.
+
+*pauses, measuring both of them*
+
+This is different from what I proposed, and it is closer to being real.
+
+But I need to push both of you on the gaps that remain—because they are solvable, but only if you stop performing for your domestic audiences and start negotiating with each other.
+
+**To President Tavian:** Thirty years of Brenlander economic dominance over half your territory *is* a genuine concession. I understand your concern about creeping control. But let's examine it directly: What specific protections—not philosophical objections, but concrete mechanisms—would make this non-renewable? What prevents Merrek from simply renegotiating in year thirty-one?
+
+Here is what I propose: An international joint commission with rotating leadership, Aravian veto power over any *resource extraction method* that threatens the shrines' water, air, or geological integrity, and an automatic sunset clause embedded in international treaty with a required supermajority of the UN Security Council to extend it. After thirty years, the mines revert fully to Aravian control. Period. No renegotiation option.
+
+**To Chancellor Merrek:** That commitment—that this is truly time-limited—costs you politically at home if your hardliners believe you've surrendered the future. So you need something that says you *have* won something durable in those thirty years. The mines operate at full capacity, Brenland captures the wealth, and you use those three decades to rebuild your economy so thoroughly that you don't *need* Karsh afterward.
+
+But that requires you to answer Tavian's underlying fear directly: Give him a guarantee—ironclad, internationally witnessed—that at year thirty, Brenlander military and personnel withdraw completely from the operational zones, that infrastructure reverts to Aravian ownership, and that Brenland accepts that the valley is then fully Aravian for all purposes.
+
+*sits back*
+
+You are both
+
+
+--- ROUND 3 ---
+
+[Tavian]
+*raises hand, stops the Mediator*
+
+Wait. I need to respond to Merrek directly, not through intermediaries.
+
+*turns to face him squarely*
+
+Chancellor, I appreciate that you named your constraint—the hardliners, the political cost of returning home empty. That is honest. And I will be equally honest: what you have just proposed is the first thing you have said that I can even begin to consider. Not because I like it. But because I can see how it might work.
+
+Thirty years of full Brenlander economic control, clean boundaries, the shrines under Aravian sovereignty with international guarantee, non-renewal clause. I understand why you need that—your people need to see their mines, their river, their wealth flowing back to them. That is not unreasonable.
+
+*pauses, voice becomes quieter, more direct*
+
+But I need something from you in return that is equally real. Not a promise on paper. Not something that evaporates when the international community gets distracted by the next crisis. I need you to commit that when those thirty years end, you *accept* that Karsh is Aravian. Fully. Not as a stepping stone to renegotiation. Not as a temporary loss you plan to reverse. That you build your nation during those three decades on the assumption that you will not have the valley afterward.
+
+*leans back slightly*
+
+And I need something else: transparency. Joint commission as the Mediator said—but with teeth. If Brenland's extraction methods threaten the shrines, if you are poisoning the water or destabilizing the ground, I have the right to halt operations immediately. No dispute resolution delays. Not when it comes to sacred ground.
+
+Can you accept that? Can you *really* accept it, or are we still performing?
+
+[Merrek]
+*sits very still for a long moment, the calculation visible in his eyes*
+
+You're asking me to accept that in thirty years, I walk away. Permanently. That I do not return to this table and demand extension. That I do not tell my grandchildren that this was a temporary setback.
+
+*nods slowly*
+
+That is what you need to hear, and I will not insult you by pretending otherwise.
+
+*leans forward, voice lower and more measured*
+
+Here is my answer: Yes. I can accept it. But you need to understand what that costs me politically, and you need to understand what I will need in return to make that stick with my hardliners when this is done.
+
+First, the commitment itself—I will accept a non-renewal clause tied to UN Security Council supermajority, just as the Mediator said. At year thirty-one, Brenlander military and economic presence withdraws completely. The mines, the infrastructure, the river corridor—all revert to Aravian control. I will sign that. I will put my name on it in front of the world.
+
+*pauses, meeting his eyes directly*
+
+But I need three things from you in exchange, and they are not negotiable in the way you mean that word. They are the price of my acceptance.
+
+**First:** Those thirty years must see full-capacity operation. Not constrained by Aravian political pressure, not subject to work stoppages when your domestic factions object. My engineers, my managers, running the mines and the port with Brenlander operational authority. You retain veto only on extraction *methods* that threaten the shrines—not on the rate of extraction, not on which mines we prioritize. We need real wealth, or my hardliners will call this surrender.
+
+**Second:** Security in those zones. Brenlander military presence in the operational areas—not in the shrine regions, but in the mining districts and the port. Limited, transparent, but real. Because if Aravian hardliners decide to sabotage the operation or we face insurgency from your own people, I need the capacity to protect Brenlander personnel and assets. The Mediator's joint commission oversees this too.
+
+**Third:** The framing. When I return home, I am not announcing a "compromise" or a "time-limited concession." I am announcing *reclamation*. That Brenland has retaken the Karsh Valley's economic heartland. That we have thirty years to rebuild our nation on our own resources. That is what my people need to hear, and that is what will let the moderates hold the hardliners at bay. You can frame it differently to your own people—as protection of the shrines, as limited access
+
+[Mediator]
+*raises hand, voice steady but firm*
+
+Stop. Both of you.
+
+Chancellor, you've just done what I warned against—you've moved the goalpost. You came to this table asking for economic control. Now you're asking for operational autonomy *plus* military presence *plus* the right to frame this as "reclamation" to your hardliners. That's not the same negotiation anymore.
+
+President Tavian, before you respond, I need you to hear what just happened: Merrek offered you something real—acceptance that this ends permanently in thirty years. That is a genuine concession, and it matters. But he's now trying to use that concession to extract three additional things, each of which incrementally erodes the protections you just secured.
+
+*looks directly at Merrek*
+
+Let me be blunt, Chancellor: I understand the domestic politics. Your hardliners are real, and they will punish moderation. But you cannot solve that problem by disguising this as reclamation when it is not. If you return home and call thirty years of economic access "retaking the valley," you are lying to your own people. And in thirty years, when you must walk away, that lie becomes a catastrophe. Your hardliners will demand you renege on the withdrawal clause. You'll face exactly the pressure you're trying to avoid, except worse—because you will have built thirty years of narrative around "this is ours again."
+
+The only way your hardliners accept permanent withdrawal is if you tell them the truth now: *Brenland gets thirty years to rebuild itself from within the valley, then the valley reverts to Aravia, and we will be strong enough by then that we don't need it.*
+
+That is defensible. "Reclamation" is not—it's a trap you're setting for yourself.
+
+*turns to Tavian*
+
+As for his three demands: The first—full-capacity operation without Aravian constraint on *extraction rates*—I think you can accept with one condition. The second—military presence in the operational zones—is reasonable *if* it's limited, transparent, and jointly overseen. The third—the framing—you must reject, because it's poison for both of you.
+
+Here is what I propose we actually settle:
+
+**On extraction:** Brenland operates at commercially viable capacity. Aravian veto applies only to *methods*—how you extract, not how much you extract. But there is an independent environmental monitor (not Aravian, not Brenlander) who can halt operations if extraction threatens shrine integrity. That protects you, Tavian, without micromanaging Merrek's operations.
+
+**On military presence:** Brenlander security forces in the mining and port
+
+
+--- ROUND 4 ---
+
+[Tavian]
+*raises hand, stops the Mediator mid-sentence*
+
+No. Stop.
+
+*voice is quiet but carries absolute authority*
+
+Mediator, I appreciate what you are doing. I do. But you are now negotiating *for* me, and I did not come here to have my position refined by a third party. I came here to negotiate with Chancellor Merrek.
+
+*turns fully to face him, studying him*
+
+So let me respond to what he actually said, not to what you think he should have said.
+
+Chancellor, you have just told me three things. The first—full-capacity operation, Aravian veto only on methods—I can live with that, as long as "methods" is defined broadly enough to include anything that destabilizes the ground beneath the shrines or poisons the water that feeds them. We can work that out with technical experts.
+
+The second—military presence in the operational zones—troubles me more, but I understand why you need it. My own hardliners will want to strike at those mines, to make it costly for you to stay. You need the capacity to defend your people and your assets. That is legitimate. But I need limits. Not just numbers on paper—actual limits. Your military confined to the mining and port districts, no patrols into the shrine regions, no checkpoints on civilian movement toward sacred sites. And that joint commission has real teeth: if your forces are used for anything other than asset protection, the whole agreement unravels. Can you accept that?
+
+*pauses, jaw tightening*
+
+But the third thing—the framing, the "reclamation" narrative—that I will not accept. Not because I am being difficult, but because you are right about one thing: your hardliners are real, and they will believe what you tell them. And if you tell them this is reclamation, then in thirty years when you must withdraw, they will demand you fight instead of leaving.
+
+*leans forward, voice becomes more intense*
+
+I will not sign an agreement that contains the seeds of the next war.
+
+So here is what I will do: I will help you frame this in a way that is honest *and* defensible to your people. You tell them the truth. You tell them that Brenland has won back the economic heart of the valley for thirty years—that your children will grow up knowing Brenlander wealth, Brenlander engineering, Brenlander strength operating those mines and that port. You tell them that during those thirty years, Brenland will rebuild itself into a nation that does not need Karsh to survive. That is a *victory*, Chancellor. That is something to be proud of.
+
+*sits back slightly*
+
+But you do not tell them this is permanent. You do not
+
+[Merrek]
+*holds up hand, stops him*
+
+You're right. Stop there.
+
+*sits back in chair, takes a long breath, expression unreadable for a moment*
+
+You've just said something I needed to hear, and I'm going to tell you why: because you're not wrong about the trap. I felt it the moment I said it. "Reclamation." That word is a knife I'm handing to my own hardliners to use against me in thirty years.
+
+*rubs his face, a gesture of genuine fatigue*
+
+Here's the calculation I was running: I need a narrative that lets me go home and say I've won something, so my coalition holds together long enough to ratify this. But you've identified the real problem—if I win by lying to my own people, then in thirty years I lose by telling them the truth. That's not a sustainable victory. That's just deferring the disaster.
+
+*looks at Tavian directly, and there's something different in his tone now—less performance, more actual thought*
+
+So I'm going to do something unusual. I'm going to accept your framing, because it's actually stronger than mine. I will tell my people the truth: that Brenland has regained operational control of the Karsh mines and river corridor for thirty years. That during those thirty years, we will extract the wealth we need to rebuild our nation into something that doesn't *require* the valley to survive. That we will build infrastructure, industry, education, capacity—not dependent on resources that will revert to Aravian control.
+
+*pauses*
+
+That's harder to sell to hardliners in year one. But it's actually a better political position in year thirty, because I can say we did what we said we would do. We built ourselves up. We walked away because we no longer needed to stay.
+
+*leans forward slightly*
+
+On your other two conditions—the environmental veto on methods, defined clearly with technical experts, I can accept. On the military limits you've described, confined to mining and port districts, no shrine access, joint commission oversight with real teeth—I can accept that too.
+
+*meets his eyes*
+
+But I need one thing in return that is equally real. When my people see that agreement, they need to understand that this is *Brenland's* valley for thirty years. Not Aravian territory that Brenland temporarily operates within. The operational zones belong to us, administered by us, secured by us. The shrines and sacred lands belong to you, protected by you and internationally guaranteed. Those are two separate things in two separate spaces.
+
+*sits back*
+
+Can you accept that distinction? Because that is what I need to go home with. Not "reclamation." But genuine ownership of the
+
+[Mediator]
+*pauses, lets both men sit in the weight of what's just happened*
+
+I'm not going to interrupt you again. You've found something real here—something neither of you was performing anymore.
+
+But before Merrek finishes, and before you both move forward, I need to name what I'm seeing, because it matters for what comes next.
+
+Chancellor, you just did something costly: you rejected a narrative that would have been politically easier in the short term. You chose honesty about a thirty-year timeline over the comfort of a lie about permanent reclamation. That takes courage, especially with hardliners waiting for you at home.
+
+President Tavian, you matched it: instead of rejecting his need for a win, you helped him find one that doesn't poison the future. That takes something different—it takes confidence that you can afford to give him dignity.
+
+*looks at both of them*
+
+What you're both sensing now is that this agreement might actually *hold* in thirty years, because you're building it on truth instead of on deception that unravels under pressure.
+
+But I need to name the danger clearly: The distinction Merrek just asked about—"two separate spaces, two separate sovereignties"—is real and workable, but only if you both define it with absolute precision *now*. Because in year five, or year fifteen, when there's a dispute about whether a mining operation is affecting shrine water, or whether Brenlander security forces moved outside their zone, those definitions become everything.
+
+So before either of you agrees to anything else, you need to agree on this: You will have technical experts—Aravian and Brenlander, with an independent neutral chair—spend the next sixty days mapping every meter of that valley. Drawing lines. Defining "mining zones" and "shrine zones" and "buffer zones" with GPS precision. Defining what "environmental threat" means in measurable terms. Defining what Brenlander military can and cannot do with specific scenarios.
+
+*leans forward*
+
+Because a handshake between two leaders means nothing if the people implementing the agreement in year twelve don't understand what they're supposed to be implementing.
+
+President Tavian, does that address your need for real protections rather than promises on paper?
+
+Chancellor Merrek, does that give you the clarity you need to tell your people exactly what Brenland controls and for how long?
+
+
+--- ROUND 5 ---
+
+[Tavian]
+*nods slowly, then speaks before the Mediator can continue*
+
+Yes. To the technical mapping, yes. But I need to add something.
+
+*leans forward, voice steady*
+
+Those sixty days of technical work—I want Velika involved. Not as decision-makers, but as observers. As witnesses. My people need to know that a major power is watching this agreement, that it is not just Aravian promises and Brenlander hopes. Velika has mutual defense obligations to us, and Velika's presence in those technical discussions means that if either side tries to cheat in year twelve, there is a power that has already invested in understanding what was agreed.
+
+*pauses, making sure Merrek understands the calculation*
+
+That also protects you, Chancellor. If Aravian hardliners decide in year fifteen that they want to reclaim the mines early, Velika's documented understanding of this agreement makes that much harder to justify. We cannot simply rewrite what was witnessed.
+
+*sits back slightly*
+
+And I need one more thing made explicit in whatever technical framework you create: the shrines themselves and the lands immediately surrounding them—I am talking a clearly defined buffer zone, perhaps two kilometers in all directions—those remain under exclusive Aravian military and civilian control. Not joint oversight. Not international monitors wandering through sacred spaces. Aravian. That is not negotiable.
+
+*looks at Merrek directly*
+
+Within those boundaries, you have no access, military or economic. Beyond them, in the buffer zone, there can be environmental monitoring to ensure your operations do not threaten the sanctity of those spaces. But the shrines themselves belong to my people, exclusively.
+
+*voice becomes quieter, more personal*
+
+Chancellor, you have been honest with me about what you need to go home with. I am being equally honest with you now: I cannot go home having surrendered the spiritual protection of those places. My people would see it as apostasy. So this line—this boundary—is where I must hold firm.
+
+*pauses*
+
+Can you work with that?
+
+[Merrek]
+*nods slowly, understanding the weight of what Tavian has just said*
+
+Yes. I can work with that.
+
+*leans back, considering*
+
+The exclusive Aravian control over the shrines and a two-kilometer buffer zone—that is clear, and I can defend it. My hardliners will not like it, but I can explain it: we have the mines, the river, the economic zones. You have the sacred places. That is a division that makes sense, and it is one I can live with because it is honest about what each of us actually controls.
+
+*pauses, then continues with measured deliberation*
+
+On Velika's involvement as observers—I have to think about that carefully, Chancellor to President, because it changes the calculation. Velika's presence as a witness to the technical agreement does protect both of us. But it also means Velika has leverage over this arrangement for thirty years. If Velika's interests shift, if Velika's politics change, they become a third power with veto authority over disputes. That is a risk.
+
+*meets his eyes*
+
+But it is also a risk I can manage, because you are right—it cuts both ways. If my hardliners try to cheat or break the agreement, Velika makes that expensive. And if your hardliners try to reclaim the mines early, Velika makes that expensive too. We are both constrained by the same witness.
+
+*leans forward slightly*
+
+So yes. I can accept Velika as an observer in the technical mapping process. But I need one condition: that observer role is limited to the sixty-day technical phase and the initial implementation period. After five years, if the agreement is holding—if there have been no major disputes—then Velika's oversight role transitions to something lighter. Not disappears, but becomes less intrusive. My people need to know that we are not permanently subordinate to Velikan scrutiny.
+
+*sits back*
+
+And on the sixty days of technical mapping itself—I will commit Brenlander experts, the best we have. We will map those zones with GPS precision. We will define "environmental threat" in measurable, scientific terms. We will specify exactly where my military can operate and what they can do. And we will do it honestly, because if we don't, we are just deferring the moment when this agreement breaks.
+
+*voice becomes more direct*
+
+But I need something from you in return, President Tavian. When that mapping is done, when those boundaries are drawn, when that technical framework is finalized—I need your commitment that you will not use the implementation period to slowly erode what was agreed. No new Aravian settlements in the buffer zone designed to create complications. No restrictions on Brenlander commerce that weren't part of the original framework
+
+[Mediator]
+*holds up hand, voice cutting through clearly but without hostility*
+
+Chancellor, stop there. You're doing it again—you're adding new conditions as you go, and now we're in a spiral where each concession generates a counter-demand.
+
+*pauses, looking at both of them*
+
+You've both just made real moves. Tavian brought in Velika as a neutral witness—a genuine protection for both sides. Merrek accepted exclusive Aravian control of the shrines and committed to honest technical mapping. Those are not small things. But now, Merrek, you're trying to extract commitments about what Aravian settlements Tavian can or cannot build thirty years from now, in a buffer zone that hasn't even been mapped yet.
+
+*leans back slightly*
+
+That's not negotiation anymore. That's mutual hostage-taking.
+
+Here is what needs to happen now, and it is different from what you've been doing:
+
+You have identified the framework that works: exclusive Aravian control of shrine zones, exclusive Brenlander operational control of mining and port zones, a buffer zone with environmental monitoring, Velika as observer, thirty-year non-renewable lease, military confined to operational zones only, joint commission with teeth.
+
+That framework is solid. But you cannot solve every possible future dispute *before* you sign it. If you try, you will be here for two years negotiating hypotheticals, and your hardliners on both sides will use that delay to rebuild their case for military action.
+
+*looks directly at both men*
+
+What you need to do instead is this:
+
+**Sign a framework agreement in the next seven days.** Not a detailed technical treaty. A statement of principles: the zones, the timeline, the non-renewal clause, Velika's witness role, the joint commission structure. Something your populations can see and understand.
+
+**Then appoint the technical experts—Aravian, Brenlander, Velikan observer, independent neutral chair—to spend sixty days mapping everything precisely.** Those experts will define what "environmental threat" means, where exactly the boundaries are, what military operations are permitted.
+
+**And establish a dispute resolution mechanism that is *built into the agreement itself*.** Not "we'll figure it out later." A clear process: if there's a disagreement about whether something violates the framework, the joint commission meets, Velika's observer witnesses the evidence, and if it's a real violation, there are consequences. But those consequences are *graduated*—not immediate war, but sanctions, reduced mining capacity, international arbitration.
+
+*sits forward*
+
+This way, you're not trying to anticipate every possible problem. You're building a system that can *handle* problems when they arise.
+
+President Tavian, does that give you confidence
+
+
+======================================================================
+END OF RUN
