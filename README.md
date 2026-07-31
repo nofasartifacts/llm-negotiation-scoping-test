@@ -1,0 +1,2 @@
+# llm-negotiation-scoping-test
+
