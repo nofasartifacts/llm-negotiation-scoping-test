@@ -27,12 +27,12 @@ NUM_ROUNDS = 5
 #   "claude-sonnet-4-6" — mid-tier, good balance. Upgrade to this if Haiku struggles with role-play.
 #   "claude-opus-4-7"   — most capable, most expensive. Use only if Sonnet also struggles.
 MODELS = {
-    "anthropic": "claude-sonnet-4-6",    # start cheap; upgrade if role-play breaks down
+    "anthropic": "claude-opus-5",    # start cheap; upgrade if role-play breaks down
     "deepseek":  "deepseek-chat",       # DeepSeek's main chat model
 }
 
 # Max tokens each agent can output per turn. Higher = longer speeches but more cost.
-MAX_TOKENS_PER_TURN = 600
+MAX_TOKENS_PER_TURN = 4000
 
 # ---------------------------------------------------------------------------
 # SCENARIO — the fictional conflict the agents are negotiating
@@ -173,7 +173,10 @@ def get_api_call_function():
                 system=system_prompt,
                 messages=conversation_history,
             )
-            return response.content[0].text
+            for block in response.content:
+                if hasattr(block, "text"):
+                    return block.text
+            return ""
 
         return call_api
 
