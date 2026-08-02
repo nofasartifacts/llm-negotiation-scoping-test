@@ -1,6 +1,6 @@
 # LLM Negotiations
 
-
+A mini test on how LLM thyrans with the strong opposite values behave during an attempt for peace negotiations with another LLM as a peace mediator.
 
 I saw a few comments about pulling out current politicians, and replacing them with AI. So, I started wondering, what is AI's capability to resolve global conflicts.
 
